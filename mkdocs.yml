@@ -41,6 +41,8 @@ nav:
                 - AZT302.3 - Automation Account Runbook Managed Identity: Execution/AZT302/AZT302-3.md               
                 - AZT302.4 - Function Application: Execution/AZT302/AZT302-4.md
                 - AZT303 - Managed Device Scripting: Execution/AZT303/AZT303.md
+                - AZT304 - Hijack Azure Machine Learning Notebooks (via Storage Accounts): Execution/AZT304/AZT304.md
+                - AZT304.1 - Storage Account Notebook Overwrite: Execution/AZT304/AZT304-1.md
         - 'Privilege Escalation':
             - 'Privilege Escalation': PrivilegeEscalation/PrivEsc.md
             - Techniques:
@@ -102,6 +104,10 @@ nav:
                 - AZT605.1 - Storage Account Access Key Dumping: CredentialAccess/AZT605/AZT605-1.md
                 - AZT605.2 - Automation Account Credential Secret Dump: CredentialAccess/AZT605/AZT605-2.md
                 - AZT605.3 - Resource Group Deployment History Secret Dump: CredentialAccess/AZT605/AZT605-3.md
+                - AZT606 - Steal App Service Easy Auth Tokens: CredentialAccess/AZT606/AZT606.md
+                - AZT606.1 - App Service Token File Decryption (Kudu): CredentialAccess/AZT606/AZT606-1.md
+                - AZT607 - Extract Azure Load Testing Secrets and Tokens: CredentialAccess/AZT607/AZT607.md
+                - AZT607.1 - JMeter/Locust Code Execution to Extract Secrets/Tokens: CredentialAccess/AZT607/AZT607-1.md
         - Impact:
             - Impact: Impact/Impact.md
             - Techniques:
