@@ -18,5 +18,5 @@ jobs:
         with:
           key: ${{ github.ref }}
           path: .cache
-      - run: pip install mkdocs-material 
+      - run: pip install --require-hashes -r requirements.txt
       - run: mkdocs gh-deploy --force
